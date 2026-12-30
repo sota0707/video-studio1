@@ -1,0 +1,7 @@
+あさがお — 使用した第三者素材
+
+書体: Zen Kurenaido (The Zen Kurenaido Project Authors) / Shippori Mincho (The Shippori Mincho Project Authors)
+  SIL Open Font License 1.1、使用文字のみに縮小。全文: fonts/OFL-*.txt
+筆・紙のエンジン: engine.js, paper.py — Lemo-Opuscar by Lemomo (LemoLab), MIT License(縦画面用に寸法を変更)
+  https://github.com/lemomo-ai/lemo-opuscar
+音楽・効果音: すべて mix.py による合成。録音素材・サンプルなし。
